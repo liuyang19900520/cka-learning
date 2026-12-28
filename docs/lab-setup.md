@@ -8,6 +8,6 @@
 
 ## 建议
 - 阶段 0–1：本机装 Docker 兼容运行时（如 colima）+ kubectl + kind。
-- 第 21 周起和整个 CKS：用 3 台 Linux 虚拟机（如 Lima，每台 2 CPU / 4 GB）跑 kubeadm。
+- 第 41 周起和整个 CKS：用 3 台 Linux 虚拟机（如 Lima，每台 2 CPU / 4 GB）跑 kubeadm。
 
 本机情况（2026-12-28）：x86_64 Mac，32 GB 内存，尚未安装 docker、kubectl、kind、helm。
