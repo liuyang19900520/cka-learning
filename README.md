@@ -1,8 +1,9 @@
 # cka-learning
 
-学习并通过 CKA（Certified Kubernetes Administrator）考试。
+从 0 掌握 Kubernetes，通过 CKA，再通过 CKS。
 
-- [考试信息](docs/exam.md)
+- [CKA 考试信息](docs/exam.md)
+- [CKS 考试信息](docs/cks.md)
 - [学习计划与进度](docs/study-plan.md)
 - [练习环境](docs/lab-setup.md)
 - `notes/`：每个考点一篇笔记
