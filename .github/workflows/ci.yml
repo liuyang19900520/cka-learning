@@ -1,0 +1,19 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  yaml:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check YAML syntax
+        run: |
+          python3 -c 'import yaml' || pip install pyyaml
+          python3 - <<'PY'
+          import pathlib, yaml
+          for p in pathlib.Path('.').rglob('*'):
+              if p.suffix in ('.yaml', '.yml') and '.git' not in p.parts:
+                  list(yaml.safe_load_all(p.read_text()))
+                  print('ok', p)
+          PY
