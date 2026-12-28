@@ -4,7 +4,7 @@
 
 - [CKA 考试信息](docs/exam.md)
 - [CKS 考试信息](docs/cks.md)
-- [学习计划与进度](docs/study-plan.md)
+- [学习任务与进度](docs/study-plan.md)
 - [练习环境](docs/lab-setup.md)
 - `notes/`：每个考点一篇笔记
 - `labs/`：练习题、YAML 和解法

@@ -7,7 +7,7 @@
 | 本机或云上的 2–3 台 Linux 虚拟机 + kubeadm | 安装、升级、节点排错（kubeadm 和节点排错必需） | 最接近考试环境 |
 
 ## 建议
-- 阶段 0–1：本机装 Docker 兼容运行时（如 colima）+ kubectl + kind。
-- 第 41 周起和整个 CKS：用 3 台 Linux 虚拟机（如 Lima，每台 2 CPU / 4 GB）跑 kubeadm。
+- 任务 5 起：本机装 Docker 兼容运行时（如 colima）+ kubectl + kind。
+- 任务 20 起和整个 CKS：用 3 台 Linux 虚拟机（如 Lima，每台 2 CPU / 4 GB）跑 kubeadm。
 
 本机情况（2026-12-28）：x86_64 Mac，32 GB 内存，尚未安装 docker、kubectl、kind、helm。
